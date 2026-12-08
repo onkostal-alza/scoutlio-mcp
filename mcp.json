@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "scoutlio": { "type": "http", "url": "https://scoutlio.com/mcp" }
+  }
+}

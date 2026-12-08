@@ -1,0 +1,13 @@
+{
+  "name": "scoutlio",
+  "displayName": "Scoutlio",
+  "version": "1.0.0",
+  "description": "Watch any web page or price and get alerts when it changes. Free plan, no card.",
+  "author": { "name": "Scoutlio", "email": "info@scoutlio.com", "url": "https://scoutlio.com" },
+  "homepage": "https://scoutlio.com/en/use-cases/ai-assistants",
+  "repository": "https://github.com/onkostal-alza/scoutlio-mcp",
+  "license": "MIT",
+  "keywords": ["website monitoring", "change detection", "price alerts"],
+  "logo": "logo.png",
+  "mcpServers": "./mcp.json"
+}

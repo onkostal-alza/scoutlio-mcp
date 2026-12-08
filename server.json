@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.scoutlio/scoutlio",
+  "title": "Scoutlio",
+  "description": "Watch any web page or price and get alerts when it changes. Free plan, no card.",
+  "version": "1.0.0",
+  "websiteUrl": "https://scoutlio.com/en/use-cases/ai-assistants",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://scoutlio.com/mcp" }
+  ]
+}
