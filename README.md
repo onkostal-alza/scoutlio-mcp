@@ -13,6 +13,14 @@ https://scoutlio.com/mcp
 - Official MCP Registry: `com.scoutlio/scoutlio`
 - Full guide: https://scoutlio.com/en/use-cases/ai-assistants
 
+## Demo
+
+Scoutlio in Claude: checking a page and the plans without an account, then signing in, watching a page, listing monitors, reading recent changes and deleting a monitor.
+
+![Scoutlio MCP demo](demo/scoutlio-mcp-demo.gif)
+
+Video: [demo/scoutlio-mcp-demo.mp4](demo/scoutlio-mcp-demo.mp4)
+
 ## What it does
 
 Scoutlio is a website change monitor. Connect it to your AI assistant and ask it to watch a page, track a product price, or tell you what changed. Scoutlio checks the page on a schedule (every 5 minutes to daily) and alerts you by email, or by Telegram, Slack or webhook on the Plus plan.
