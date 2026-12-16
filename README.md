@@ -56,6 +56,12 @@ Typical uses: new rental or job listings, price drops and restocks, competitor p
 claude mcp add --transport http scoutlio https://scoutlio.com/mcp
 ```
 
+**Gemini CLI**:
+
+```
+gemini extensions install https://github.com/onkostal-alza/scoutlio-mcp
+```
+
 **Cursor, VS Code, Cline, Windsurf and other clients** (`mcp.json`):
 
 ```json
