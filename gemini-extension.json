@@ -1,7 +1,7 @@
 {
   "name": "scoutlio",
-  "version": "1.0.0",
-  "description": "Watch any web page or price and get alerts when it changes. Free plan, no card.",
+  "version": "1.0.1",
+  "description": "Watch any web page or price and get alerts when it changes. 14-day free trial, no card.",
   "mcpServers": {
     "scoutlio": {
       "httpUrl": "https://scoutlio.com/mcp"
