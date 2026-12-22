@@ -1,6 +1,6 @@
 # Scoutlio MCP server
 
-[Scoutlio](https://scoutlio.com) watches any web page or price and alerts you when it changes. Free plan, no card.
+[Scoutlio](https://scoutlio.com) watches any web page or price and alerts you when it changes. 14-day free trial, no card.
 
 This repository documents Scoutlio's **hosted remote MCP server**. There is nothing to install: add the URL below to your AI assistant.
 
@@ -25,7 +25,7 @@ Video: [demo/scoutlio-mcp-demo.mp4](demo/scoutlio-mcp-demo.mp4)
 
 Scoutlio is a website change monitor. Connect it to your AI assistant and ask it to watch a page, track a product price, or tell you what changed. Scoutlio checks the page on a schedule (every 5 minutes to daily) and alerts you by email, or by Telegram, Slack or webhook on the Plus plan.
 
-Without an account the assistant can test-check any public page (`check_page`) and show the plans (`get_plans`). After you sign in with your Scoutlio account (free: 5 pages checked daily) it can create, list, change, pause and delete monitors, run a check right now and read exactly which lines were added or removed.
+Without an account the assistant can test-check any public page (`check_page`) and show the plans (`get_plans`). After you sign in with your Scoutlio account (new accounts: 14 days of Plus free, no card) it can create, list, change, pause and delete monitors, run a check right now and read exactly which lines were added or removed.
 
 Typical uses: new rental or job listings, price drops and restocks, competitor pricing pages, tenders and official notices.
 
