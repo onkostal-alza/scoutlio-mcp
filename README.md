@@ -23,7 +23,7 @@ Video: [demo/scoutlio-mcp-demo.mp4](demo/scoutlio-mcp-demo.mp4)
 
 ## What it does
 
-Scoutlio is a website change monitor. Connect it to your AI assistant and ask it to watch a page, track a product price, or tell you what changed. Scoutlio checks the page on a schedule (every 5 minutes to daily) and alerts you by email, or by Telegram, Slack or webhook on the Plus plan.
+Scoutlio is a website change monitor. Connect it to your AI assistant and ask it to watch a page, track a product price, or tell you what changed. Scoutlio checks the page on a schedule (daily, hourly or every 10 minutes) and alerts you by email, Slack or webhook.
 
 Without an account the assistant can test-check any public page (`check_page`) and show the plans (`get_plans`). After you sign in with your Scoutlio account (new accounts: 14 days of Plus free, no card) it can create, list, change, pause and delete monitors, run a check right now and read exactly which lines were added or removed.
 
